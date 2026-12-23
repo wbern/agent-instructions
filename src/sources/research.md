@@ -4,6 +4,8 @@ argument-hint: <research topic or question>
 _hint: Deep research
 _category: Utilities
 _order: 20
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->

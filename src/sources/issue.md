@@ -4,6 +4,8 @@ argument-hint: [optional-issue-number]
 _hint: Analyze issue
 _category: Planning
 _order: 1
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 Analyze GitHub issue and create TDD implementation plan.

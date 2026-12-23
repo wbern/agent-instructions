@@ -4,6 +4,8 @@ argument-hint: <exploration description>
 _hint: Explore first
 _category: Test-Driven Development
 _order: 1
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**

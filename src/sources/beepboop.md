@@ -4,6 +4,8 @@ argument-hint: <task-description>
 _hint: AI attribution
 _category: Utilities
 _order: 2
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # AI-Attributed Communication Command

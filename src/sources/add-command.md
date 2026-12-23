@@ -4,6 +4,8 @@ argument-hint: <command-name> <description>
 _hint: Create command
 _category: Utilities
 _order: 3
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->

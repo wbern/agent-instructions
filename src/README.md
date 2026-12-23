@@ -212,6 +212,12 @@ flowchart TB
 
 ## Available Commands
 
+### Model labels
+
+Each command below is labelled with the month it was first added and the leading Claude coding model at that time. I did not record which model I wrote or tested each one with, so read the label as a date stamp. New commands get their own label.
+
+Models have improved since, and the newest need less of this guidance. If yours already writes one failing test at a time unprompted, you can skip the TDD commands. They are still a good starting point if you are new to TDD with agents. They can also be worth trying with local models, some of which now feel about as capable as the models of that time.
+
 <!-- docs COMMANDS_LIST -->
 <!-- /docs -->
 

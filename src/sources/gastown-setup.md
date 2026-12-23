@@ -4,6 +4,8 @@ argument-hint: (no arguments - interactive)
 _hint: Bootstrap Gas Town
 _category: Utilities
 _order: 51
+_added: May 2026
+_model: Opus 4.7
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->

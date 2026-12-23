@@ -4,6 +4,8 @@ argument-hint: (no arguments)
 _hint: Cleanup worktree
 _category: Worktree Management
 _order: 2
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # Worktree Cleanup

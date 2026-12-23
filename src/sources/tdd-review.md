@@ -4,6 +4,8 @@ argument-hint: [optional test file or directory path]
 _hint: Review tests
 _category: Test-Driven Development
 _order: 45
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->

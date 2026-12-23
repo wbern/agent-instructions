@@ -4,6 +4,8 @@ argument-hint: (optional) [branch, PR#, or PR URL] - defaults to current branch
 _hint: Review code
 _category: Workflow
 _order: 35
+_added: Dec 2025
+_model: Opus 4.5
 _requested-tools:
   - Bash(git diff:*)
   - Bash(git status:*)

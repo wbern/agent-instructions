@@ -230,54 +230,60 @@ flowchart TB
 
 ## Available Commands
 
+### Model labels
+
+Each command below is labelled with the month it was first added and the leading Claude coding model at that time. I did not record which model I wrote or tested each one with, so read the label as a date stamp. New commands get their own label.
+
+Models have improved since, and the newest need less of this guidance. If yours already writes one failing test at a time unprompted, you can skip the TDD commands. They are still a good starting point if you are new to TDD with agents. They can also be worth trying with local models, some of which now feel about as capable as the models of that time.
+
 ### Planning
 
-+ `/issue` - Analyze GitHub issue and create TDD implementation plan
-+ `/create-issues` - Create implementation plan from feature/requirement with PRD-style discovery and TDD acceptance criteria
++ `/issue` - Analyze GitHub issue and create TDD implementation plan _(Oct 2025, Sonnet 4.5)_
++ `/create-issues` - Create implementation plan from feature/requirement with PRD-style discovery and TDD acceptance criteria _(Dec 2025, Opus 4.5)_
 
 ### Test-Driven Development
 
-+ `/spike` - Execute TDD Spike Phase - exploratory coding to understand problem space before TDD
-+ `/tdd` - Remind agent about TDD approach and continue conversation
-+ `/red` - Execute TDD Red Phase - write ONE failing test
-+ `/green` - Execute TDD Green Phase - write minimal implementation to pass the failing test
-+ `/refactor` - Execute TDD Refactor Phase - improve code structure while keeping tests green
-+ `/cycle` - Execute complete TDD cycle - Red, Green, and Refactor phases in sequence
-+ `/simplify` - Reduce code complexity while keeping tests green
-+ `/tdd-review` - Review test suite quality against FIRST principles and TDD anti-patterns
++ `/spike` - Execute TDD Spike Phase - exploratory coding to understand problem space before TDD _(Oct 2025, Sonnet 4.5)_
++ `/tdd` - Remind agent about TDD approach and continue conversation _(Nov 2025, Sonnet 4.5)_
++ `/red` - Execute TDD Red Phase - write ONE failing test _(Oct 2025, Sonnet 4.5)_
++ `/green` - Execute TDD Green Phase - write minimal implementation to pass the failing test _(Oct 2025, Sonnet 4.5)_
++ `/refactor` - Execute TDD Refactor Phase - improve code structure while keeping tests green _(Oct 2025, Sonnet 4.5)_
++ `/cycle` - Execute complete TDD cycle - Red, Green, and Refactor phases in sequence _(Oct 2025, Sonnet 4.5)_
++ `/simplify` - Reduce code complexity while keeping tests green _(Dec 2025, Opus 4.5)_
++ `/tdd-review` - Review test suite quality against FIRST principles and TDD anti-patterns _(Dec 2025, Opus 4.5)_
 
 ### Workflow
 
-+ `/commit` - Create a git commit following project standards
-+ `/busycommit` - Create multiple atomic git commits, one logical change at a time
-+ `/pr` - Creates a pull request using GitHub MCP
-+ `/summarize` - Summarize conversation progress and next steps
-+ `/gap` - Analyze conversation context for unaddressed items and gaps
-+ `/code-review` - Code review using dynamic category detection and domain-specific analysis
-+ `/polish` - Review and address issues in existing code - fix problems or justify skipping
++ `/commit` - Create a git commit following project standards _(Oct 2025, Sonnet 4.5)_
++ `/busycommit` - Create multiple atomic git commits, one logical change at a time _(Dec 2025, Opus 4.5)_
++ `/pr` - Creates a pull request using GitHub MCP _(Nov 2025, Sonnet 4.5)_
++ `/summarize` - Summarize conversation progress and next steps _(Nov 2025, Opus 4.5)_
++ `/gap` - Analyze conversation context for unaddressed items and gaps _(Nov 2025, Opus 4.5)_
++ `/code-review` - Code review using dynamic category detection and domain-specific analysis _(Dec 2025, Opus 4.5)_
++ `/polish` - Review and address issues in existing code - fix problems or justify skipping _(Feb 2026, Opus 4.5)_
 
 ### Ship / Show / Ask
 
-+ `/pr-ship` - Ship code directly to main - for small, obvious changes that don't need review
-+ `/pr-show` - Show code to team with auto-merge - for changes that should be visible but don't need approval
-+ `/pr-ask` - Request team review and approval - for complex changes needing discussion
++ `/pr-ship` - Ship code directly to main - for small, obvious changes that don't need review _(Nov 2025, Sonnet 4.5)_
++ `/pr-show` - Show code to team with auto-merge - for changes that should be visible but don't need approval _(Nov 2025, Sonnet 4.5)_
++ `/pr-ask` - Request team review and approval - for complex changes needing discussion _(Nov 2025, Sonnet 4.5)_
 
 ### Worktree Management
 
-+ `/worktree-setup` - Initial setup of a repo for the worktree-friendly [repo]/main layout, with optional main.2/main.3 parallel copies for trunk-based work
-+ `/worktree-add` - Add a new git worktree from branch name or issue URL, copy settings, install deps, and open in current IDE
-+ `/worktree-cleanup` - Clean up merged worktrees by verifying PR/issue status, consolidating settings, and removing stale worktrees
++ `/worktree-setup` - Initial setup of a repo for the worktree-friendly [repo]/main layout, with optional main.2/main.3 parallel copies for trunk-based work _(May 2026, Opus 4.7)_
++ `/worktree-add` - Add a new git worktree from branch name or issue URL, copy settings, install deps, and open in current IDE _(Nov 2025, Sonnet 4.5)_
++ `/worktree-cleanup` - Clean up merged worktrees by verifying PR/issue status, consolidating settings, and removing stale worktrees _(Nov 2025, Sonnet 4.5)_
 
 ### Utilities
 
-+ `/beepboop` - Communicate AI-generated content with transparent attribution
-+ `/add-command` - Guide for creating new slash commands
-+ `/kata` - Generate a TDD practice challenge with boilerplate test setup
-+ `/create-adr` - Create a new Architecture Decision Record (ADR)
-+ `/research` - Research a problem in parallel via web docs, web search, codebase exploration, and deep ultrathink
-+ `/commit-hook-checklist` - Audit commit-hook automation as gates against AI slop and broken commits (Node.js, Go, polyglot)
-+ `/upgrade-deps` - Check for dependency upgrades and assess safety before updating
-+ `/gastown-setup` - Bootstrap a new Gas Town installation, optionally with the wbern/gastown-me-and-my-crew preset for manual-mode operation
++ `/beepboop` - Communicate AI-generated content with transparent attribution _(Nov 2025, Sonnet 4.5)_
++ `/add-command` - Guide for creating new slash commands _(Nov 2025, Sonnet 4.5)_
++ `/kata` - Generate a TDD practice challenge with boilerplate test setup _(Dec 2025, Opus 4.5)_
++ `/create-adr` - Create a new Architecture Decision Record (ADR) _(Feb 2026, Opus 4.5)_
++ `/research` - Research a problem in parallel via web docs, web search, codebase exploration, and deep ultrathink _(Dec 2025, Opus 4.5)_
++ `/commit-hook-checklist` - Audit commit-hook automation as gates against AI slop and broken commits (Node.js, Go, polyglot) _(May 2026, Opus 4.7)_
++ `/upgrade-deps` - Check for dependency upgrades and assess safety before updating _(Feb 2026, Opus 4.5)_
++ `/gastown-setup` - Bootstrap a new Gas Town installation, optionally with the wbern/gastown-me-and-my-crew preset for manual-mode operation _(May 2026, Opus 4.7)_
 
 ## Getting Started
 

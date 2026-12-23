@@ -4,6 +4,8 @@ argument-hint: <command-name> <command-info>
 _hint: Create command
 _category: Utilities
 _order: 99
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->
@@ -43,6 +45,8 @@ argument-hint: [optional-arg] or <required-arg> or (no arguments - interactive)
 _hint: Short 2-3 word hint
 _category: Test-Driven Development | Planning | Workflow | Ship / Show / Ask | Utilities | [Something else]
 _order: 1-99
+_added: Month Year (this month)
+_model: Leading Claude coding model this month, e.g. Sonnet 4.5
 ---
 ```
 

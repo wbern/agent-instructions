@@ -4,6 +4,8 @@ argument-hint: (no arguments - interactive)
 _hint: Practice kata
 _category: Utilities
 _order: 10
+_added: Dec 2025
+_model: Opus 4.5
 _requested-tools:
   - WebFetch(domain:raw.githubusercontent.com)
   - WebFetch(domain:api.github.com)

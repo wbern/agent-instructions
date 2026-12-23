@@ -3,49 +3,49 @@
 exports[`generateCommandsMarkdown > should generate markdown for multiple categories 1`] = `
 "### Test-Driven Development
 
-- \`/red\` - Write failing test
+- \`/red\` - Write failing test _(Oct 2025, Sonnet 4.5)_
 
 ### Workflow
 
-- \`/commit\` - Create commit
+- \`/commit\` - Create commit _(Oct 2025, Sonnet 4.5)_
 
 ### Worktree Management
 
-- \`/worktree-add\` - Add worktree"
+- \`/worktree-add\` - Add worktree _(Oct 2025, Sonnet 4.5)_"
 `;
 
 exports[`generateCommandsMarkdown > should generate markdown for single category 1`] = `
 "### Test-Driven Development
 
-- \`/red\` - Write failing test
-- \`/green\` - Make test pass"
+- \`/red\` - Write failing test _(Oct 2025, Sonnet 4.5)_
+- \`/green\` - Make test pass _(Oct 2025, Sonnet 4.5)_"
 `;
 
 exports[`generateCommandsMarkdown > should maintain category order 1`] = `
 "### Test-Driven Development
 
-- \`/red\` - Write failing test
+- \`/red\` - Write failing test _(Oct 2025, Sonnet 4.5)_
 
 ### Workflow
 
-- \`/commit\` - Create commit
+- \`/commit\` - Create commit _(Oct 2025, Sonnet 4.5)_
 
 ### Worktree Management
 
-- \`/worktree-add\` - Add worktree
+- \`/worktree-add\` - Add worktree _(Oct 2025, Sonnet 4.5)_
 
 ### Utilities
 
-- \`/add-command\` - Add new command"
+- \`/add-command\` - Add new command _(Oct 2025, Sonnet 4.5)_"
 `;
 
 exports[`generateCommandsMarkdown > should sort commands by order within category 1`] = `
 "### Test-Driven Development
 
-- \`/spike\` - Spike phase
-- \`/red\` - Write failing test
-- \`/green\` - Make test pass
-- \`/cycle\` - Full cycle"
+- \`/spike\` - Spike phase _(Oct 2025, Sonnet 4.5)_
+- \`/red\` - Write failing test _(Oct 2025, Sonnet 4.5)_
+- \`/green\` - Make test pass _(Oct 2025, Sonnet 4.5)_
+- \`/cycle\` - Full cycle _(Oct 2025, Sonnet 4.5)_"
 `;
 
 exports[`parseFrontmatter > should parse frontmatter from markdown 1`] = `

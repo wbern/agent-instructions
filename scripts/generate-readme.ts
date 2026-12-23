@@ -33,6 +33,9 @@ const CategorySchema = v.picklist(CategoryValues);
 const RequiredFrontmatterSchema = v.object({
   description: v.pipe(v.string(), v.minLength(1)),
   _order: v.number(),
+  // Month the command was first added, and the leading Claude coding model then
+  _added: v.pipe(v.string(), v.minLength(1)),
+  _model: v.pipe(v.string(), v.minLength(1)),
 });
 
 // Schema for INCLUDE transform options
@@ -45,6 +48,8 @@ interface Frontmatter {
   description?: string;
   _category?: string;
   _order?: number | string;
+  _added?: string;
+  _model?: string;
   [key: string]: unknown;
 }
 
@@ -53,6 +58,8 @@ interface Command {
   description: string;
   category: string;
   order: number;
+  added: string;
+  model: string;
 }
 
 interface TransformArgs {
@@ -192,6 +199,8 @@ function createConfig(withBeads: boolean): TransformConfig {
             description: validated.description,
             category: getCategory(frontmatter),
             order: validated._order,
+            added: validated._added,
+            model: validated._model,
           };
         });
 
@@ -265,7 +274,7 @@ function generateCommandsMarkdown(commands: Command[]): string {
     });
 
     for (const cmd of cmds) {
-      markdown += `- \`/${cmd.name}\` - ${cmd.description}\n`;
+      markdown += `- \`/${cmd.name}\` - ${cmd.description} _(${cmd.added}, ${cmd.model})_\n`;
     }
 
     markdown += "\n";
@@ -435,12 +444,12 @@ export async function processMarkdownFiles(
 
 // Export for testing
 export {
-  parseFrontmatter,
-  getCategory,
+  CATEGORIES,
+  cleanFrontmatter,
+  createConfig,
   generateCommandsMarkdown,
   generateCommandsMetadata,
   generateExampleConversations,
-  createConfig,
-  cleanFrontmatter,
-  CATEGORIES,
+  getCategory,
+  parseFrontmatter,
 };

@@ -4,6 +4,8 @@ argument-hint: <repo-url-or-existing-clone-path> [target-parent-dir]
 _hint: Setup worktree layout
 _category: Worktree Management
 _order: 0
+_added: May 2026
+_model: Opus 4.7
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->

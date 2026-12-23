@@ -4,6 +4,8 @@ argument-hint: [optional additional info]
 _hint: Summarize chat
 _category: Workflow
 _order: 10
+_added: Nov 2025
+_model: Opus 4.5
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->

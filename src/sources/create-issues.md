@@ -4,6 +4,8 @@ argument-hint: <feature/requirement description or GitHub issue URL/number>
 _hint: Create issues
 _category: Planning
 _order: 2
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 # Create Issues: PRD-Informed Task Planning for TDD

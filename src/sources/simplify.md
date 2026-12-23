@@ -4,6 +4,8 @@ argument-hint: [file, function, or area to simplify]
 _hint: Reduce complexity
 _category: Test-Driven Development
 _order: 16
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->

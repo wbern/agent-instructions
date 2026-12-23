@@ -4,6 +4,8 @@ argument-hint: <feature or requirement description>
 _hint: Full TDD cycle
 _category: Test-Driven Development
 _order: 5
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**

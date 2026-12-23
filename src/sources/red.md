@@ -4,6 +4,8 @@ argument-hint: [optional additional info]
 _hint: Failing test
 _category: Test-Driven Development
 _order: 2
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**

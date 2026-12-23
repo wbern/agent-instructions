@@ -4,6 +4,8 @@ argument-hint: [optional-pr-title-and-description]
 _hint: Request review
 _category: Ship / Show / Ask
 _order: 3
+_added: Nov 2025
+_model: Sonnet 4.5
 _selectedByDefault: false
 ---
 

@@ -4,6 +4,8 @@ argument-hint: [optional-commit-description]
 _hint: Atomic commits
 _category: Workflow
 _order: 2
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->

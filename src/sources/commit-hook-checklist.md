@@ -4,6 +4,8 @@ argument-hint: (no arguments - interactive)
 _hint: Audit commit hooks
 _category: Utilities
 _order: 25
+_added: May 2026
+_model: Opus 4.7
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->

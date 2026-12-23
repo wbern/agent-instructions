@@ -4,6 +4,8 @@ argument-hint: [optional-commit-message]
 _hint: Direct to main
 _category: Ship / Show / Ask
 _order: 1
+_added: Nov 2025
+_model: Sonnet 4.5
 _selectedByDefault: false
 ---
 

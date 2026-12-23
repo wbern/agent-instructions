@@ -117,12 +117,16 @@ describe("generateCommandsMarkdown", () => {
         description: "Write failing test",
         category: "Test-Driven Development",
         order: 2,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
       {
         name: "green",
         description: "Make test pass",
         category: "Test-Driven Development",
         order: 3,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
     ];
 
@@ -137,18 +141,24 @@ describe("generateCommandsMarkdown", () => {
         description: "Write failing test",
         category: "Test-Driven Development",
         order: 2,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
       {
         name: "commit",
         description: "Create commit",
         category: "Workflow",
         order: 1,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
       {
         name: "worktree-add",
         description: "Add worktree",
         category: "Worktree Management",
         order: 1,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
     ];
 
@@ -163,24 +173,32 @@ describe("generateCommandsMarkdown", () => {
         description: "Spike phase",
         category: "Test-Driven Development",
         order: 1,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
       {
         name: "cycle",
         description: "Full cycle",
         category: "Test-Driven Development",
         order: 5,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
       {
         name: "green",
         description: "Make test pass",
         category: "Test-Driven Development",
         order: 3,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
       {
         name: "red",
         description: "Write failing test",
         category: "Test-Driven Development",
         order: 2,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
     ];
 
@@ -195,18 +213,24 @@ describe("generateCommandsMarkdown", () => {
         description: "Zebra command",
         category: "Workflow",
         order: 1,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
       {
         name: "alpha",
         description: "Alpha command",
         category: "Workflow",
         order: 1,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
       {
         name: "beta",
         description: "Beta command",
         category: "Workflow",
         order: 1,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
     ];
 
@@ -228,24 +252,32 @@ describe("generateCommandsMarkdown", () => {
         description: "Add new command",
         category: "Utilities",
         order: 1,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
       {
         name: "red",
         description: "Write failing test",
         category: "Test-Driven Development",
         order: 2,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
       {
         name: "worktree-add",
         description: "Add worktree",
         category: "Worktree Management",
         order: 1,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
       {
         name: "commit",
         description: "Create commit",
         category: "Workflow",
         order: 1,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
     ];
 
@@ -267,6 +299,8 @@ describe("generateCommandsMarkdown", () => {
         description: "Test command",
         category: "Invalid Category",
         order: 1,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
     ];
 
@@ -282,6 +316,8 @@ describe("generateCommandsMarkdown", () => {
         description: "Summarize conversation progress and next steps",
         category: "Workflow",
         order: 10,
+        added: "Oct 2025",
+        model: "Sonnet 4.5",
       },
     ];
 

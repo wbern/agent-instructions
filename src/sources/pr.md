@@ -4,6 +4,8 @@ argument-hint: [optional-pr-title-and-description]
 _hint: Create PR
 _category: Workflow
 _order: 5
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # Create Pull Request

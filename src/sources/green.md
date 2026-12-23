@@ -4,6 +4,8 @@ argument-hint: <implementation description>
 _hint: Make it pass
 _category: Test-Driven Development
 _order: 3
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**

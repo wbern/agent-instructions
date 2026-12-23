@@ -95,8 +95,11 @@ This command guides you through creating a properly structured command with the 
    _hint: Short 2-3 word hint
    _category: Test-Driven Development | Planning | Workflow | Utilities
    _order: 1-99
+   _added: Oct 2025
+   _model: Sonnet 4.5
    ---
    ```
+   `_added` is the month you add the command and `_model` is the leading Claude coding model that month, even if you wrote or tested it with a different one. The README shows both.
 3. Use INCLUDE syntax for shared content:
    ```markdown
    <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->

@@ -4,6 +4,8 @@ argument-hint: <title or topic of the architectural decision>
 _hint: Create ADR
 _category: Utilities
 _order: 20
+_added: Feb 2026
+_model: Opus 4.5
 ---
 
 # Create ADR: Architecture Decision Record Creator

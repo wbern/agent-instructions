@@ -48,6 +48,8 @@ argument-hint: [optional-arg] or <required-arg> or (no arguments - interactive)
 _hint: Short 2-3 word hint
 _category: Test-Driven Development | Planning | Workflow | Ship / Show / Ask | Utilities | [Something else]
 _order: 1-99
+_added: Month Year (this month)
+_model: Leading Claude coding model this month, e.g. Sonnet 4.5
 ---
 ```
 

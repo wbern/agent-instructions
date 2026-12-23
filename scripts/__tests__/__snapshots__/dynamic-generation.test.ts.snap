@@ -7,6 +7,8 @@ argument-hint: <command-name> <description>
 _hint: Create command
 _category: Utilities
 _order: 3
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 ## General Guidelines
@@ -165,6 +167,8 @@ argument-hint: <task-description>
 _hint: AI attribution
 _category: Utilities
 _order: 2
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # AI-Attributed Communication Command
@@ -226,6 +230,8 @@ argument-hint: [optional-commit-description]
 _hint: Atomic commits
 _category: Workflow
 _order: 2
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -319,6 +325,8 @@ argument-hint: (optional) [branch, PR#, or PR URL] - defaults to current branch
 _hint: Review code
 _category: Workflow
 _order: 35
+_added: Dec 2025
+_model: Opus 4.5
 _requested-tools:
   - Bash(git diff:*)
   - Bash(git status:*)
@@ -608,6 +616,8 @@ argument-hint: [optional-commit-description]
 _hint: Git commit
 _category: Workflow
 _order: 1
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 ## General Guidelines
@@ -672,6 +682,8 @@ argument-hint: (no arguments - interactive)
 _hint: Audit commit hooks
 _category: Utilities
 _order: 25
+_added: May 2026
+_model: Opus 4.7
 ---
 
 ## General Guidelines
@@ -874,6 +886,8 @@ argument-hint: <title or topic of the architectural decision>
 _hint: Create ADR
 _category: Utilities
 _order: 20
+_added: Feb 2026
+_model: Opus 4.5
 ---
 
 # Create ADR: Architecture Decision Record Creator
@@ -1120,6 +1134,8 @@ argument-hint: <feature/requirement description or GitHub issue URL/number>
 _hint: Create issues
 _category: Planning
 _order: 2
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 # Create Issues: PRD-Informed Task Planning for TDD
@@ -1309,6 +1325,8 @@ argument-hint: <feature or requirement description>
 _hint: Full TDD cycle
 _category: Test-Driven Development
 _order: 5
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**
@@ -1419,6 +1437,8 @@ argument-hint: [optional additional info]
 _hint: Find gaps
 _category: Workflow
 _order: 11
+_added: Nov 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -1471,6 +1491,8 @@ argument-hint: (no arguments - interactive)
 _hint: Bootstrap Gas Town
 _category: Utilities
 _order: 51
+_added: May 2026
+_model: Opus 4.7
 ---
 
 ## General Guidelines
@@ -1619,6 +1641,8 @@ argument-hint: <implementation description>
 _hint: Make it pass
 _category: Test-Driven Development
 _order: 3
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**
@@ -1729,6 +1753,8 @@ argument-hint: [optional-issue-number]
 _hint: Analyze issue
 _category: Planning
 _order: 1
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 Analyze GitHub issue and create TDD implementation plan.
@@ -1896,6 +1922,8 @@ argument-hint: (no arguments - interactive)
 _hint: Practice kata
 _category: Utilities
 _order: 10
+_added: Dec 2025
+_model: Opus 4.5
 _requested-tools:
   - WebFetch(domain:raw.githubusercontent.com)
   - WebFetch(domain:api.github.com)
@@ -2352,6 +2380,8 @@ argument-hint: [branch, PR#, file, or area to polish]
 _hint: Fix or skip issues
 _category: Workflow
 _order: 36
+_added: Feb 2026
+_model: Opus 4.5
 _requested-tools:
   - Bash(git diff:*)
   - Bash(git status:*)
@@ -2548,6 +2578,8 @@ argument-hint: [optional-pr-title-and-description]
 _hint: Create PR
 _category: Workflow
 _order: 5
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # Create Pull Request
@@ -2644,6 +2676,8 @@ argument-hint: [optional-pr-title-and-description]
 _hint: Request review
 _category: Ship / Show / Ask
 _order: 3
+_added: Nov 2025
+_model: Sonnet 4.5
 _selectedByDefault: false
 ---
 
@@ -2803,6 +2837,8 @@ argument-hint: [optional-commit-message]
 _hint: Direct to main
 _category: Ship / Show / Ask
 _order: 1
+_added: Nov 2025
+_model: Sonnet 4.5
 _selectedByDefault: false
 ---
 
@@ -2916,6 +2952,8 @@ argument-hint: [optional-pr-title-and-description]
 _hint: Auto-merge PR
 _category: Ship / Show / Ask
 _order: 2
+_added: Nov 2025
+_model: Sonnet 4.5
 _selectedByDefault: false
 ---
 
@@ -3045,6 +3083,8 @@ argument-hint: [optional additional info]
 _hint: Failing test
 _category: Test-Driven Development
 _order: 2
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**
@@ -3164,6 +3204,8 @@ argument-hint: <refactoring description>
 _hint: Clean up code
 _category: Test-Driven Development
 _order: 4
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**
@@ -3301,6 +3343,8 @@ argument-hint: <research topic or question>
 _hint: Deep research
 _category: Utilities
 _order: 20
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -3397,6 +3441,8 @@ argument-hint: [file, function, or area to simplify]
 _hint: Reduce complexity
 _category: Test-Driven Development
 _order: 16
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -3492,6 +3538,8 @@ argument-hint: <exploration description>
 _hint: Explore first
 _category: Test-Driven Development
 _order: 1
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**
@@ -3602,6 +3650,8 @@ argument-hint: [optional additional info]
 _hint: Summarize chat
 _category: Workflow
 _order: 10
+_added: Nov 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -3667,6 +3717,8 @@ argument-hint: [optional-response-to-last-message]
 _hint: TDD reminder
 _category: Test-Driven Development
 _order: 1
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # TDD Reminder
@@ -3776,6 +3828,8 @@ argument-hint: [optional test file or directory path]
 _hint: Review tests
 _category: Test-Driven Development
 _order: 45
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -3893,6 +3947,8 @@ argument-hint: (no arguments - interactive)
 _hint: Upgrade packages
 _category: Utilities
 _order: 50
+_added: Feb 2026
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -4087,6 +4143,8 @@ argument-hint: <branch-name-or-issue-url> [optional-base-branch]
 _hint: Add worktree
 _category: Worktree Management
 _order: 1
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # Git Worktree Setup
@@ -4459,6 +4517,8 @@ argument-hint: (no arguments)
 _hint: Cleanup worktree
 _category: Worktree Management
 _order: 2
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # Worktree Cleanup
@@ -4724,6 +4784,8 @@ argument-hint: <repo-url-or-existing-clone-path> [target-parent-dir]
 _hint: Setup worktree layout
 _category: Worktree Management
 _order: 0
+_added: May 2026
+_model: Opus 4.7
 ---
 
 ## General Guidelines
@@ -4873,6 +4935,8 @@ argument-hint: <command-name> <description>
 _hint: Create command
 _category: Utilities
 _order: 3
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 ## General Guidelines
@@ -5030,6 +5094,8 @@ argument-hint: <task-description>
 _hint: AI attribution
 _category: Utilities
 _order: 2
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # AI-Attributed Communication Command
@@ -5090,6 +5156,8 @@ argument-hint: [optional-commit-description]
 _hint: Atomic commits
 _category: Workflow
 _order: 2
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -5182,6 +5250,8 @@ argument-hint: (optional) [branch, PR#, or PR URL] - defaults to current branch
 _hint: Review code
 _category: Workflow
 _order: 35
+_added: Dec 2025
+_model: Opus 4.5
 _requested-tools:
   - Bash(git diff:*)
   - Bash(git status:*)
@@ -5470,6 +5540,8 @@ argument-hint: [optional-commit-description]
 _hint: Git commit
 _category: Workflow
 _order: 1
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 ## General Guidelines
@@ -5533,6 +5605,8 @@ argument-hint: (no arguments - interactive)
 _hint: Audit commit hooks
 _category: Utilities
 _order: 25
+_added: May 2026
+_model: Opus 4.7
 ---
 
 ## General Guidelines
@@ -5734,6 +5808,8 @@ argument-hint: <title or topic of the architectural decision>
 _hint: Create ADR
 _category: Utilities
 _order: 20
+_added: Feb 2026
+_model: Opus 4.5
 ---
 
 # Create ADR: Architecture Decision Record Creator
@@ -5979,6 +6055,8 @@ argument-hint: <feature/requirement description or GitHub issue URL/number>
 _hint: Create issues
 _category: Planning
 _order: 2
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 # Create Issues: PRD-Informed Task Planning for TDD
@@ -6108,6 +6186,8 @@ argument-hint: <feature or requirement description>
 _hint: Full TDD cycle
 _category: Test-Driven Development
 _order: 5
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**
@@ -6215,6 +6295,8 @@ argument-hint: [optional additional info]
 _hint: Find gaps
 _category: Workflow
 _order: 11
+_added: Nov 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -6265,6 +6347,8 @@ argument-hint: (no arguments - interactive)
 _hint: Bootstrap Gas Town
 _category: Utilities
 _order: 51
+_added: May 2026
+_model: Opus 4.7
 ---
 
 ## General Guidelines
@@ -6412,6 +6496,8 @@ argument-hint: <implementation description>
 _hint: Make it pass
 _category: Test-Driven Development
 _order: 3
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**
@@ -6519,6 +6605,8 @@ argument-hint: [optional-issue-number]
 _hint: Analyze issue
 _category: Planning
 _order: 1
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 Analyze GitHub issue and create TDD implementation plan.
@@ -6677,6 +6765,8 @@ argument-hint: (no arguments - interactive)
 _hint: Practice kata
 _category: Utilities
 _order: 10
+_added: Dec 2025
+_model: Opus 4.5
 _requested-tools:
   - WebFetch(domain:raw.githubusercontent.com)
   - WebFetch(domain:api.github.com)
@@ -7132,6 +7222,8 @@ argument-hint: [branch, PR#, file, or area to polish]
 _hint: Fix or skip issues
 _category: Workflow
 _order: 36
+_added: Feb 2026
+_model: Opus 4.5
 _requested-tools:
   - Bash(git diff:*)
   - Bash(git status:*)
@@ -7327,6 +7419,8 @@ argument-hint: [optional-pr-title-and-description]
 _hint: Create PR
 _category: Workflow
 _order: 5
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # Create Pull Request
@@ -7414,6 +7508,8 @@ argument-hint: [optional-pr-title-and-description]
 _hint: Request review
 _category: Ship / Show / Ask
 _order: 3
+_added: Nov 2025
+_model: Sonnet 4.5
 _selectedByDefault: false
 ---
 
@@ -7564,6 +7660,8 @@ argument-hint: [optional-commit-message]
 _hint: Direct to main
 _category: Ship / Show / Ask
 _order: 1
+_added: Nov 2025
+_model: Sonnet 4.5
 _selectedByDefault: false
 ---
 
@@ -7668,6 +7766,8 @@ argument-hint: [optional-pr-title-and-description]
 _hint: Auto-merge PR
 _category: Ship / Show / Ask
 _order: 2
+_added: Nov 2025
+_model: Sonnet 4.5
 _selectedByDefault: false
 ---
 
@@ -7788,6 +7888,8 @@ argument-hint: [optional additional info]
 _hint: Failing test
 _category: Test-Driven Development
 _order: 2
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**
@@ -7904,6 +8006,8 @@ argument-hint: <refactoring description>
 _hint: Clean up code
 _category: Test-Driven Development
 _order: 4
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**
@@ -8038,6 +8142,8 @@ argument-hint: <research topic or question>
 _hint: Deep research
 _category: Utilities
 _order: 20
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -8133,6 +8239,8 @@ argument-hint: [file, function, or area to simplify]
 _hint: Reduce complexity
 _category: Test-Driven Development
 _order: 16
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -8227,6 +8335,8 @@ argument-hint: <exploration description>
 _hint: Explore first
 _category: Test-Driven Development
 _order: 1
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 **User arguments:**
@@ -8334,6 +8444,8 @@ argument-hint: [optional additional info]
 _hint: Summarize chat
 _category: Workflow
 _order: 10
+_added: Nov 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -8391,6 +8503,8 @@ argument-hint: [optional-response-to-last-message]
 _hint: TDD reminder
 _category: Test-Driven Development
 _order: 1
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # TDD Reminder
@@ -8499,6 +8613,8 @@ argument-hint: [optional test file or directory path]
 _hint: Review tests
 _category: Test-Driven Development
 _order: 45
+_added: Dec 2025
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -8613,6 +8729,8 @@ argument-hint: (no arguments - interactive)
 _hint: Upgrade packages
 _category: Utilities
 _order: 50
+_added: Feb 2026
+_model: Opus 4.5
 ---
 
 ## General Guidelines
@@ -8806,6 +8924,8 @@ argument-hint: <branch-name-or-issue-url> [optional-base-branch]
 _hint: Add worktree
 _category: Worktree Management
 _order: 1
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # Git Worktree Setup
@@ -9177,6 +9297,8 @@ argument-hint: (no arguments)
 _hint: Cleanup worktree
 _category: Worktree Management
 _order: 2
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # Worktree Cleanup
@@ -9441,6 +9563,8 @@ argument-hint: <repo-url-or-existing-clone-path> [target-parent-dir]
 _hint: Setup worktree layout
 _category: Worktree Management
 _order: 0
+_added: May 2026
+_model: Opus 4.7
 ---
 
 ## General Guidelines

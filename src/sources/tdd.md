@@ -4,6 +4,8 @@ argument-hint: [optional-response-to-last-message]
 _hint: TDD reminder
 _category: Test-Driven Development
 _order: 1
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # TDD Reminder

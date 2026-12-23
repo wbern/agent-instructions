@@ -4,6 +4,8 @@ argument-hint: [optional-commit-description]
 _hint: Git commit
 _category: Workflow
 _order: 1
+_added: Oct 2025
+_model: Sonnet 4.5
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->

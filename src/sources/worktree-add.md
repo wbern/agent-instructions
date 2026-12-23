@@ -4,6 +4,8 @@ argument-hint: <branch-name-or-issue-url> [optional-base-branch]
 _hint: Add worktree
 _category: Worktree Management
 _order: 1
+_added: Nov 2025
+_model: Sonnet 4.5
 ---
 
 # Git Worktree Setup

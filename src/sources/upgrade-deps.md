@@ -4,6 +4,8 @@ argument-hint: (no arguments - interactive)
 _hint: Upgrade packages
 _category: Utilities
 _order: 50
+_added: Feb 2026
+_model: Opus 4.5
 ---
 
 <!-- docs INCLUDE path='src/fragments/universal-guidelines.md' -->
